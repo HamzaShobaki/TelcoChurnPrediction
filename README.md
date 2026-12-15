@@ -10,10 +10,10 @@
 - **Institution:** American University of Madaba (AUM)
 - **Deliverable:** Phase 1 Proposal (Idea, Problem Statement, and Setup)
 
-| Student Name | Student ID |
+| Student Name | 
 | :--- | :--- |
-| **Hamza Shobaki** | 2410171 |
-| **Samer Abuzeineh** | 2410385 |
+| **Hamza Shobaki** | 
+| **Samer Abuzeineh** | 
 
 ---
 
