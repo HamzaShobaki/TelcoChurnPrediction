@@ -12,10 +12,7 @@
   - **Phase 1:** Project Proposal (Idea, Problem Statement, and Environment Setup)
   - **Phase 2:** Data Warehousing, Cleaning, EDA, Leak-Free Preprocessing & Baseline Mining Models
 
-| Student Name |
-| :--- |
-| **Hamza Shobaki** |
-| **Samer Abuzeineh** |
+
 
 ---
 
