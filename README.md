@@ -83,7 +83,7 @@ With class imbalance (~26.5% churn prevalence), high **Churn Recall (≥ 0.80)**
 
 ---
 
-## 📂 5. Repository Directory Layout
+## 📂 7. Repository Directory Layout
 ```
 TelcoChurnPrediction/
 ├── README.md                              # Project documentation (Phase 1 & Phase 2)
